@@ -279,7 +279,14 @@
                 pasteGroup,
                 fileGroup,
                 ruleGroup,
-                submitBtn
+                submitBtn,
+                createEl('small', { className: 'peppol-help-text' }, [
+                    'Your file is processed only to return the result and is deleted immediately afterwards; it is not kept. ',
+                    createEl('a', {
+                        text: 'Privacy Policy',
+                        attrs: { href: 'https://eaglessoft.com/privacy-policy/', target: '_blank', rel: 'noopener noreferrer' }
+                    })
+                ])
             ]);
 
             const resultSection = createEl('div', {

@@ -508,6 +508,10 @@
     font-size: 0.85rem;
 }
 
+.peppol-help-text a {
+    color: inherit;
+}
+
 /* Button */
 .peppol-btn-primary {
     width: 100%;
